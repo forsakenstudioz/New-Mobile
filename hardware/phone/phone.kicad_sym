@@ -1,0 +1,660 @@
+(kicad_symbol_lib (version 20220914) (generator gen_schematic)
+  (symbol "SC668S" (in_bom yes) (on_board yes)
+    (property "Reference" "U" (at -73.66 139.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "SC668S" (at -73.66 137.16 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "Quectel SC668S&SC696S Series Hardware Design v1.0.0" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "ki_description" "Quectel SC668S LTE Cat 4 Android smart module, 43 x 44 mm LCC+LGA, 323 pads" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (symbol "SC668S_0_1"
+      (rectangle (start -73.66 137.16) (end 73.66 -139.70) (stroke (width 0.254) (type default)) (fill (type background)))
+    )
+    (symbol "SC668S_1_1"
+      (pin power_in line (at -76.20 134.62 0) (length 2.54)
+        (name "VBAT" (effects (font (size 1.016 1.016)))) (number "36" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at -76.20 134.62 0) (length 2.54) hide
+        (name "VBAT" (effects (font (size 1.016 1.016)))) (number "37" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at -76.20 134.62 0) (length 2.54) hide
+        (name "VBAT" (effects (font (size 1.016 1.016)))) (number "38" (effects (font (size 1.016 1.016)))))
+      (pin passive line (at -76.20 132.08 0) (length 2.54)
+        (name "VRTC" (effects (font (size 1.016 1.016)))) (number "16" (effects (font (size 1.016 1.016)))))
+      (pin power_out line (at -76.20 129.54 0) (length 2.54)
+        (name "LDO9A_1V8" (effects (font (size 1.016 1.016)))) (number "9" (effects (font (size 1.016 1.016)))))
+      (pin power_out line (at -76.20 127.00 0) (length 2.54)
+        (name "LDO12A_1V8" (effects (font (size 1.016 1.016)))) (number "10" (effects (font (size 1.016 1.016)))))
+      (pin power_out line (at -76.20 124.46 0) (length 2.54)
+        (name "LDO14A_1V8" (effects (font (size 1.016 1.016)))) (number "158" (effects (font (size 1.016 1.016)))))
+      (pin power_out line (at -76.20 121.92 0) (length 2.54)
+        (name "ELDO1_2V8" (effects (font (size 1.016 1.016)))) (number "11" (effects (font (size 1.016 1.016)))))
+      (pin power_out line (at -76.20 119.38 0) (length 2.54)
+        (name "ELDO2_2V85" (effects (font (size 1.016 1.016)))) (number "12" (effects (font (size 1.016 1.016)))))
+      (pin power_out line (at -76.20 116.84 0) (length 2.54)
+        (name "LDO1C_1V2" (effects (font (size 1.016 1.016)))) (number "15" (effects (font (size 1.016 1.016)))))
+      (pin power_out line (at -76.20 114.30 0) (length 2.54)
+        (name "LDO2C_1V1" (effects (font (size 1.016 1.016)))) (number "13" (effects (font (size 1.016 1.016)))))
+      (pin power_out line (at -76.20 111.76 0) (length 2.54)
+        (name "LDO3C_2V8" (effects (font (size 1.016 1.016)))) (number "14" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 106.68 0) (length 2.54)
+        (name "PWRKEY" (effects (font (size 1.016 1.016)))) (number "39" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 104.14 0) (length 2.54)
+        (name "VOL_UP" (effects (font (size 1.016 1.016)))) (number "146" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 101.60 0) (length 2.54)
+        (name "VOL_DOWN" (effects (font (size 1.016 1.016)))) (number "147" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 99.06 0) (length 2.54)
+        (name "CBL_PWR_N" (effects (font (size 1.016 1.016)))) (number "240" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 96.52 0) (length 2.54)
+        (name "USB_BOOT" (effects (font (size 1.016 1.016)))) (number "57" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 91.44 0) (length 2.54)
+        (name "USB_VBUS" (effects (font (size 1.016 1.016)))) (number "41" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 91.44 0) (length 2.54) hide
+        (name "USB_VBUS" (effects (font (size 1.016 1.016)))) (number "42" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 88.90 0) (length 2.54)
+        (name "USB_DP" (effects (font (size 1.016 1.016)))) (number "32" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 86.36 0) (length 2.54)
+        (name "USB_DM" (effects (font (size 1.016 1.016)))) (number "33" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 83.82 0) (length 2.54)
+        (name "USB_CC1" (effects (font (size 1.016 1.016)))) (number "224" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 81.28 0) (length 2.54)
+        (name "USB_CC2" (effects (font (size 1.016 1.016)))) (number "223" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 78.74 0) (length 2.54)
+        (name "USB_SS_SEL" (effects (font (size 1.016 1.016)))) (number "226" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 76.20 0) (length 2.54)
+        (name "USB_ID" (effects (font (size 1.016 1.016)))) (number "30" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 73.66 0) (length 2.54)
+        (name "GPIO_130" (effects (font (size 1.016 1.016)))) (number "247" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 71.12 0) (length 2.54)
+        (name "USB_SS1_RX_P" (effects (font (size 1.016 1.016)))) (number "171" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 68.58 0) (length 2.54)
+        (name "USB_SS1_RX_M" (effects (font (size 1.016 1.016)))) (number "172" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 66.04 0) (length 2.54)
+        (name "USB_SS1_TX_P" (effects (font (size 1.016 1.016)))) (number "174" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 63.50 0) (length 2.54)
+        (name "USB_SS1_TX_M" (effects (font (size 1.016 1.016)))) (number "175" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 60.96 0) (length 2.54)
+        (name "USB_SS2_RX_P" (effects (font (size 1.016 1.016)))) (number "162" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 58.42 0) (length 2.54)
+        (name "USB_SS2_RX_M" (effects (font (size 1.016 1.016)))) (number "161" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 55.88 0) (length 2.54)
+        (name "USB_SS2_TX_P" (effects (font (size 1.016 1.016)))) (number "165" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 53.34 0) (length 2.54)
+        (name "USB_SS2_TX_M" (effects (font (size 1.016 1.016)))) (number "164" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 50.80 0) (length 2.54)
+        (name "DP_AUX_P" (effects (font (size 1.016 1.016)))) (number "216" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 48.26 0) (length 2.54)
+        (name "DP_AUX_N" (effects (font (size 1.016 1.016)))) (number "215" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 45.72 0) (length 2.54)
+        (name "DP_HPD" (effects (font (size 1.016 1.016)))) (number "217" (effects (font (size 1.016 1.016)))))
+      (pin power_out line (at -76.20 40.64 0) (length 2.54)
+        (name "USIM1_VDD" (effects (font (size 1.016 1.016)))) (number "141" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 38.10 0) (length 2.54)
+        (name "USIM1_DATA" (effects (font (size 1.016 1.016)))) (number "142" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 35.56 0) (length 2.54)
+        (name "USIM1_CLK" (effects (font (size 1.016 1.016)))) (number "143" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 33.02 0) (length 2.54)
+        (name "USIM1_RST" (effects (font (size 1.016 1.016)))) (number "144" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 30.48 0) (length 2.54)
+        (name "USIM1_DET" (effects (font (size 1.016 1.016)))) (number "145" (effects (font (size 1.016 1.016)))))
+      (pin power_out line (at -76.20 27.94 0) (length 2.54)
+        (name "USIM2_VDD" (effects (font (size 1.016 1.016)))) (number "210" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 25.40 0) (length 2.54)
+        (name "USIM2_DATA" (effects (font (size 1.016 1.016)))) (number "209" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 22.86 0) (length 2.54)
+        (name "USIM2_CLK" (effects (font (size 1.016 1.016)))) (number "208" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 20.32 0) (length 2.54)
+        (name "USIM2_RST" (effects (font (size 1.016 1.016)))) (number "207" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 17.78 0) (length 2.54)
+        (name "USIM2_DET" (effects (font (size 1.016 1.016)))) (number "256" (effects (font (size 1.016 1.016)))))
+      (pin power_out line (at -76.20 12.70 0) (length 2.54)
+        (name "SD_VDD" (effects (font (size 1.016 1.016)))) (number "63" (effects (font (size 1.016 1.016)))))
+      (pin power_out line (at -76.20 10.16 0) (length 2.54)
+        (name "SD_PU_VDD" (effects (font (size 1.016 1.016)))) (number "179" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 7.62 0) (length 2.54)
+        (name "SD_CLK" (effects (font (size 1.016 1.016)))) (number "70" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 5.08 0) (length 2.54)
+        (name "SD_CMD" (effects (font (size 1.016 1.016)))) (number "69" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 2.54 0) (length 2.54)
+        (name "SD_DATA0" (effects (font (size 1.016 1.016)))) (number "68" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 -0.00 0) (length 2.54)
+        (name "SD_DATA1" (effects (font (size 1.016 1.016)))) (number "67" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 -2.54 0) (length 2.54)
+        (name "SD_DATA2" (effects (font (size 1.016 1.016)))) (number "66" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 -5.08 0) (length 2.54)
+        (name "SD_DATA3" (effects (font (size 1.016 1.016)))) (number "65" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 -7.62 0) (length 2.54)
+        (name "SD_DET" (effects (font (size 1.016 1.016)))) (number "64" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 -12.70 0) (length 2.54)
+        (name "DBG_TXD" (effects (font (size 1.016 1.016)))) (number "5" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 -15.24 0) (length 2.54)
+        (name "DBG_RXD" (effects (font (size 1.016 1.016)))) (number "6" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 -17.78 0) (length 2.54)
+        (name "UART03_TXD" (effects (font (size 1.016 1.016)))) (number "7" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 -20.32 0) (length 2.54)
+        (name "UART03_RXD" (effects (font (size 1.016 1.016)))) (number "8" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 -22.86 0) (length 2.54)
+        (name "UART00_TXD" (effects (font (size 1.016 1.016)))) (number "199" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 -25.40 0) (length 2.54)
+        (name "UART00_RXD" (effects (font (size 1.016 1.016)))) (number "198" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 -27.94 0) (length 2.54)
+        (name "UART00_RTS" (effects (font (size 1.016 1.016)))) (number "245" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 -30.48 0) (length 2.54)
+        (name "UART00_CTS" (effects (font (size 1.016 1.016)))) (number "246" (effects (font (size 1.016 1.016)))))
+      (pin open_collector line (at -76.20 -33.02 0) (length 2.54)
+        (name "I2C11_SCL" (effects (font (size 1.016 1.016)))) (number "205" (effects (font (size 1.016 1.016)))))
+      (pin open_collector line (at -76.20 -35.56 0) (length 2.54)
+        (name "I2C11_SDA" (effects (font (size 1.016 1.016)))) (number "204" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 -38.10 0) (length 2.54)
+        (name "SPI10_CS" (effects (font (size 1.016 1.016)))) (number "58" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 -40.64 0) (length 2.54)
+        (name "SPI10_CLK" (effects (font (size 1.016 1.016)))) (number "59" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 -43.18 0) (length 2.54)
+        (name "SPI10_MOSI" (effects (font (size 1.016 1.016)))) (number "60" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 -45.72 0) (length 2.54)
+        (name "SPI10_MISO" (effects (font (size 1.016 1.016)))) (number "61" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 -48.26 0) (length 2.54)
+        (name "SPI13_CS" (effects (font (size 1.016 1.016)))) (number "203" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 -50.80 0) (length 2.54)
+        (name "SPI13_CLK" (effects (font (size 1.016 1.016)))) (number "250" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 -53.34 0) (length 2.54)
+        (name "SPI13_MOSI" (effects (font (size 1.016 1.016)))) (number "249" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 -55.88 0) (length 2.54)
+        (name "SPI13_MISO" (effects (font (size 1.016 1.016)))) (number "251" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 -58.42 0) (length 2.54)
+        (name "MI2S_DATA0" (effects (font (size 1.016 1.016)))) (number "154" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 -60.96 0) (length 2.54)
+        (name "MI2S_DATA1" (effects (font (size 1.016 1.016)))) (number "155" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 -63.50 0) (length 2.54)
+        (name "MI2S_WS" (effects (font (size 1.016 1.016)))) (number "156" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 -66.04 0) (length 2.54)
+        (name "MI2S_SCLK" (effects (font (size 1.016 1.016)))) (number "212" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 -71.12 0) (length 2.54)
+        (name "ANT_MAIN" (effects (font (size 1.016 1.016)))) (number "19" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 -73.66 0) (length 2.54)
+        (name "ANT_DRX" (effects (font (size 1.016 1.016)))) (number "149" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 -76.20 0) (length 2.54)
+        (name "ANT_GNSS" (effects (font (size 1.016 1.016)))) (number "134" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 -78.74 0) (length 2.54)
+        (name "ANT_WIFI/BT" (effects (font (size 1.016 1.016)))) (number "129" (effects (font (size 1.016 1.016)))))
+      (pin output line (at -76.20 -81.28 0) (length 2.54)
+        (name "GNSS_LNA_EN" (effects (font (size 1.016 1.016)))) (number "202" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 -83.82 0) (length 2.54)
+        (name "GRFC_33" (effects (font (size 1.016 1.016)))) (number "241" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at -76.20 -86.36 0) (length 2.54)
+        (name "GRFC_36" (effects (font (size 1.016 1.016)))) (number "242" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 -88.90 0) (length 2.54)
+        (name "ADC0" (effects (font (size 1.016 1.016)))) (number "151" (effects (font (size 1.016 1.016)))))
+      (pin input line (at -76.20 -91.44 0) (length 2.54)
+        (name "ADC1" (effects (font (size 1.016 1.016)))) (number "153" (effects (font (size 1.016 1.016)))))
+      (pin passive line (at -76.20 -93.98 0) (length 2.54)
+        (name "S2A" (effects (font (size 1.016 1.016)))) (number "211" (effects (font (size 1.016 1.016)))))
+      (pin passive line (at -76.20 -96.52 0) (length 2.54)
+        (name "S2B" (effects (font (size 1.016 1.016)))) (number "233" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 134.62 180) (length 2.54)
+        (name "DSI_CLK_P" (effects (font (size 1.016 1.016)))) (number "115" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 132.08 180) (length 2.54)
+        (name "DSI_CLK_N" (effects (font (size 1.016 1.016)))) (number "116" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 129.54 180) (length 2.54)
+        (name "DSI_LN0_P" (effects (font (size 1.016 1.016)))) (number "117" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 127.00 180) (length 2.54)
+        (name "DSI_LN0_N" (effects (font (size 1.016 1.016)))) (number "118" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 124.46 180) (length 2.54)
+        (name "DSI_LN1_P" (effects (font (size 1.016 1.016)))) (number "119" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 121.92 180) (length 2.54)
+        (name "DSI_LN1_N" (effects (font (size 1.016 1.016)))) (number "120" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 119.38 180) (length 2.54)
+        (name "DSI_LN2_P" (effects (font (size 1.016 1.016)))) (number "121" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 116.84 180) (length 2.54)
+        (name "DSI_LN2_N" (effects (font (size 1.016 1.016)))) (number "122" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 114.30 180) (length 2.54)
+        (name "DSI_LN3_P" (effects (font (size 1.016 1.016)))) (number "123" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 111.76 180) (length 2.54)
+        (name "DSI_LN3_N" (effects (font (size 1.016 1.016)))) (number "124" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 109.22 180) (length 2.54)
+        (name "LCD_TE" (effects (font (size 1.016 1.016)))) (number "126" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 106.68 180) (length 2.54)
+        (name "LCD_RST" (effects (font (size 1.016 1.016)))) (number "127" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 104.14 180) (length 2.54)
+        (name "PWM" (effects (font (size 1.016 1.016)))) (number "152" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 99.06 180) (length 2.54)
+        (name "TP_RST" (effects (font (size 1.016 1.016)))) (number "138" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 96.52 180) (length 2.54)
+        (name "TP_INT" (effects (font (size 1.016 1.016)))) (number "139" (effects (font (size 1.016 1.016)))))
+      (pin open_collector line (at 76.20 93.98 180) (length 2.54)
+        (name "TP_I2C_SCL" (effects (font (size 1.016 1.016)))) (number "140" (effects (font (size 1.016 1.016)))))
+      (pin open_collector line (at 76.20 91.44 180) (length 2.54)
+        (name "TP_I2C_SDA" (effects (font (size 1.016 1.016)))) (number "206" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 86.36 180) (length 2.54)
+        (name "CSI0_CLK_P" (effects (font (size 1.016 1.016)))) (number "77" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 83.82 180) (length 2.54)
+        (name "CSI0_CLK_N" (effects (font (size 1.016 1.016)))) (number "78" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 81.28 180) (length 2.54)
+        (name "CSI0_LN0_P" (effects (font (size 1.016 1.016)))) (number "79" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 78.74 180) (length 2.54)
+        (name "CSI0_LN0_N" (effects (font (size 1.016 1.016)))) (number "80" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 76.20 180) (length 2.54)
+        (name "CSI0_LN1_P" (effects (font (size 1.016 1.016)))) (number "81" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 73.66 180) (length 2.54)
+        (name "CSI0_LN1_N" (effects (font (size 1.016 1.016)))) (number "82" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 71.12 180) (length 2.54)
+        (name "CSI0_LN2_P" (effects (font (size 1.016 1.016)))) (number "83" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 68.58 180) (length 2.54)
+        (name "CSI0_LN2_N" (effects (font (size 1.016 1.016)))) (number "84" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 66.04 180) (length 2.54)
+        (name "CSI0_LN3_P" (effects (font (size 1.016 1.016)))) (number "85" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 63.50 180) (length 2.54)
+        (name "CSI0_LN3_N" (effects (font (size 1.016 1.016)))) (number "86" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 60.96 180) (length 2.54)
+        (name "CSI1_CLK_P" (effects (font (size 1.016 1.016)))) (number "88" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 58.42 180) (length 2.54)
+        (name "CSI1_CLK_N" (effects (font (size 1.016 1.016)))) (number "89" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 55.88 180) (length 2.54)
+        (name "CSI1_LN0_P" (effects (font (size 1.016 1.016)))) (number "90" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 53.34 180) (length 2.54)
+        (name "CSI1_LN0_N" (effects (font (size 1.016 1.016)))) (number "91" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 50.80 180) (length 2.54)
+        (name "CSI1_LN1_P" (effects (font (size 1.016 1.016)))) (number "92" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 48.26 180) (length 2.54)
+        (name "CSI1_LN1_N" (effects (font (size 1.016 1.016)))) (number "93" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 45.72 180) (length 2.54)
+        (name "CSI1_LN2_P" (effects (font (size 1.016 1.016)))) (number "94" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 43.18 180) (length 2.54)
+        (name "CSI1_LN2_N" (effects (font (size 1.016 1.016)))) (number "95" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 40.64 180) (length 2.54)
+        (name "CSI1_LN3_P" (effects (font (size 1.016 1.016)))) (number "96" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 38.10 180) (length 2.54)
+        (name "CSI1_LN3_N" (effects (font (size 1.016 1.016)))) (number "97" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 35.56 180) (length 2.54)
+        (name "CSI2_CLK_P" (effects (font (size 1.016 1.016)))) (number "183" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 33.02 180) (length 2.54)
+        (name "CSI2_CLK_N" (effects (font (size 1.016 1.016)))) (number "184" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 30.48 180) (length 2.54)
+        (name "CSI2_LN0_P" (effects (font (size 1.016 1.016)))) (number "185" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 27.94 180) (length 2.54)
+        (name "CSI2_LN0_N" (effects (font (size 1.016 1.016)))) (number "186" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 25.40 180) (length 2.54)
+        (name "CSI2_LN1_P" (effects (font (size 1.016 1.016)))) (number "187" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 22.86 180) (length 2.54)
+        (name "CSI2_LN1_N" (effects (font (size 1.016 1.016)))) (number "188" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 20.32 180) (length 2.54)
+        (name "CSI2_LN2_P" (effects (font (size 1.016 1.016)))) (number "189" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 17.78 180) (length 2.54)
+        (name "CSI2_LN2_N" (effects (font (size 1.016 1.016)))) (number "190" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 15.24 180) (length 2.54)
+        (name "CSI2_LN3_P" (effects (font (size 1.016 1.016)))) (number "191" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 12.70 180) (length 2.54)
+        (name "CSI2_LN3_N" (effects (font (size 1.016 1.016)))) (number "192" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 10.16 180) (length 2.54)
+        (name "MCAM_MCLK" (effects (font (size 1.016 1.016)))) (number "99" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 7.62 180) (length 2.54)
+        (name "SCAM_MCLK" (effects (font (size 1.016 1.016)))) (number "100" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 5.08 180) (length 2.54)
+        (name "DCAM_MCLK" (effects (font (size 1.016 1.016)))) (number "194" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 2.54 180) (length 2.54)
+        (name "CAM4_MCLK" (effects (font (size 1.016 1.016)))) (number "236" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -0.00 180) (length 2.54)
+        (name "MCAM_RST" (effects (font (size 1.016 1.016)))) (number "74" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -2.54 180) (length 2.54)
+        (name "SCAM_RST" (effects (font (size 1.016 1.016)))) (number "72" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -5.08 180) (length 2.54)
+        (name "DCAM_RST" (effects (font (size 1.016 1.016)))) (number "180" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -7.62 180) (length 2.54)
+        (name "MCAM_PWDN" (effects (font (size 1.016 1.016)))) (number "73" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -10.16 180) (length 2.54)
+        (name "SCAM_PWDN" (effects (font (size 1.016 1.016)))) (number "71" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -12.70 180) (length 2.54)
+        (name "DCAM_PWDN" (effects (font (size 1.016 1.016)))) (number "181" (effects (font (size 1.016 1.016)))))
+      (pin open_collector line (at 76.20 -15.24 180) (length 2.54)
+        (name "CAM_I2C_SCL" (effects (font (size 1.016 1.016)))) (number "75" (effects (font (size 1.016 1.016)))))
+      (pin open_collector line (at 76.20 -17.78 180) (length 2.54)
+        (name "CAM_I2C_SDA" (effects (font (size 1.016 1.016)))) (number "76" (effects (font (size 1.016 1.016)))))
+      (pin open_collector line (at 76.20 -20.32 180) (length 2.54)
+        (name "DCAM_I2C_SCL" (effects (font (size 1.016 1.016)))) (number "196" (effects (font (size 1.016 1.016)))))
+      (pin open_collector line (at 76.20 -22.86 180) (length 2.54)
+        (name "DCAM_I2C_SDA" (effects (font (size 1.016 1.016)))) (number "197" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 -27.94 180) (length 2.54)
+        (name "MIC1_P" (effects (font (size 1.016 1.016)))) (number "44" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 -30.48 180) (length 2.54)
+        (name "MIC1_M" (effects (font (size 1.016 1.016)))) (number "45" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 -33.02 180) (length 2.54)
+        (name "MIC2_P" (effects (font (size 1.016 1.016)))) (number "46" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 -35.56 180) (length 2.54)
+        (name "MIC3_P" (effects (font (size 1.016 1.016)))) (number "169" (effects (font (size 1.016 1.016)))))
+      (pin passive line (at 76.20 -38.10 180) (length 2.54)
+        (name "MIC_GND" (effects (font (size 1.016 1.016)))) (number "168" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -40.64 180) (length 2.54)
+        (name "MIC_BIAS1" (effects (font (size 1.016 1.016)))) (number "167" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -43.18 180) (length 2.54)
+        (name "MIC_BIAS3" (effects (font (size 1.016 1.016)))) (number "28" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 -45.72 180) (length 2.54)
+        (name "HS_DET" (effects (font (size 1.016 1.016)))) (number "48" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -48.26 180) (length 2.54)
+        (name "HPH_L" (effects (font (size 1.016 1.016)))) (number "49" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -50.80 180) (length 2.54)
+        (name "HPH_R" (effects (font (size 1.016 1.016)))) (number "51" (effects (font (size 1.016 1.016)))))
+      (pin passive line (at 76.20 -53.34 180) (length 2.54)
+        (name "HPH_GND" (effects (font (size 1.016 1.016)))) (number "50" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -55.88 180) (length 2.54)
+        (name "EAR_P" (effects (font (size 1.016 1.016)))) (number "53" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -58.42 180) (length 2.54)
+        (name "EAR_M" (effects (font (size 1.016 1.016)))) (number "52" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -60.96 180) (length 2.54)
+        (name "SPK_P" (effects (font (size 1.016 1.016)))) (number "55" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 76.20 -63.50 180) (length 2.54)
+        (name "SPK_M" (effects (font (size 1.016 1.016)))) (number "54" (effects (font (size 1.016 1.016)))))
+      (pin open_collector line (at 76.20 -68.58 180) (length 2.54)
+        (name "SENSOR_I2C_SCL" (effects (font (size 1.016 1.016)))) (number "131" (effects (font (size 1.016 1.016)))))
+      (pin open_collector line (at 76.20 -71.12 180) (length 2.54)
+        (name "SENSOR_I2C_SDA" (effects (font (size 1.016 1.016)))) (number "132" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 -73.66 180) (length 2.54)
+        (name "ACCL_INT" (effects (font (size 1.016 1.016)))) (number "252" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 -76.20 180) (length 2.54)
+        (name "GYRO_INT" (effects (font (size 1.016 1.016)))) (number "255" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 -78.74 180) (length 2.54)
+        (name "MAG_INT" (effects (font (size 1.016 1.016)))) (number "254" (effects (font (size 1.016 1.016)))))
+      (pin input line (at 76.20 -81.28 180) (length 2.54)
+        (name "ALPS_INT" (effects (font (size 1.016 1.016)))) (number "253" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -86.36 180) (length 2.54)
+        (name "GPIO_8" (effects (font (size 1.016 1.016)))) (number "227" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -88.90 180) (length 2.54)
+        (name "GPIO_9" (effects (font (size 1.016 1.016)))) (number "228" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -91.44 180) (length 2.54)
+        (name "GPIO_26" (effects (font (size 1.016 1.016)))) (number "136" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -93.98 180) (length 2.54)
+        (name "GPIO_27" (effects (font (size 1.016 1.016)))) (number "137" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -96.52 180) (length 2.54)
+        (name "GPIO_43" (effects (font (size 1.016 1.016)))) (number "238" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -99.06 180) (length 2.54)
+        (name "GPIO_83" (effects (font (size 1.016 1.016)))) (number "200" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -101.60 180) (length 2.54)
+        (name "GPIO_84" (effects (font (size 1.016 1.016)))) (number "201" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -104.14 180) (length 2.54)
+        (name "GPIO_85" (effects (font (size 1.016 1.016)))) (number "237" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -106.68 180) (length 2.54)
+        (name "GPIO_95" (effects (font (size 1.016 1.016)))) (number "113" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -109.22 180) (length 2.54)
+        (name "GPIO_97" (effects (font (size 1.016 1.016)))) (number "114" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -111.76 180) (length 2.54)
+        (name "GPIO_117" (effects (font (size 1.016 1.016)))) (number "213" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -114.30 180) (length 2.54)
+        (name "GPIO_119" (effects (font (size 1.016 1.016)))) (number "234" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -116.84 180) (length 2.54)
+        (name "GPIO_123" (effects (font (size 1.016 1.016)))) (number "230" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -119.38 180) (length 2.54)
+        (name "GPIO_124" (effects (font (size 1.016 1.016)))) (number "229" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -121.92 180) (length 2.54)
+        (name "GPIO_125" (effects (font (size 1.016 1.016)))) (number "232" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -124.46 180) (length 2.54)
+        (name "GPIO_126" (effects (font (size 1.016 1.016)))) (number "231" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -127.00 180) (length 2.54)
+        (name "GPIO_127" (effects (font (size 1.016 1.016)))) (number "178" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -129.54 180) (length 2.54)
+        (name "GPIO_128" (effects (font (size 1.016 1.016)))) (number "177" (effects (font (size 1.016 1.016)))))
+      (pin bidirectional line (at 76.20 -132.08 180) (length 2.54)
+        (name "GPIO_131" (effects (font (size 1.016 1.016)))) (number "248" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54)
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "3" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "4" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "18" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "20" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "31" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "34" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "35" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "40" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "43" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "47" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "56" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "62" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "87" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "98" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "101" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "112" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "125" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "128" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "130" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "133" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "135" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "148" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "150" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "159" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "163" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "170" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "173" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "176" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "182" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "193" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "195" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "219" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "225" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "243" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "257" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "258" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "259" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "260" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "261" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "262" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "263" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "264" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "265" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "266" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "267" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "268" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "269" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "270" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "271" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "272" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "273" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "274" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "275" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "276" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "277" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "278" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "279" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "280" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "281" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "282" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "283" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "284" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "285" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "286" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "287" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "288" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "289" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "290" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "291" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "292" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "293" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "294" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "295" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "296" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "297" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "298" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "299" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "300" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "301" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "302" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "303" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "304" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "305" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "306" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "307" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "308" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "309" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "310" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "311" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "312" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "313" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "314" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "315" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "316" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "317" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "318" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "319" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "320" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "321" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "322" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at 0.00 -142.24 90) (length 2.54) hide
+        (name "GND" (effects (font (size 1.016 1.016)))) (number "323" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "17" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "21" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "22" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "23" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "24" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "25" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "26" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "27" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "29" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "102" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "103" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "104" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "105" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "106" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "107" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "108" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "109" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "110" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "111" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "157" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "160" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "166" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "214" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "218" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "220" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "221" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "222" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "235" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "239" (effects (font (size 1.016 1.016)))))
+      (pin no_connect line (at 10.16 -142.24 90) (length 2.54) hide
+        (name "RESERVED" (effects (font (size 1.016 1.016)))) (number "244" (effects (font (size 1.016 1.016)))))
+    )
+  )
+)
