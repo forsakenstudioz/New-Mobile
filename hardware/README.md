@@ -20,11 +20,13 @@ The files are in KiCad 7 format. KiCad 8 and 9 open them and upgrade them on sav
 | Audio, keys and vibration | CTIA jack with detect, earpiece, loudspeaker, two mics (driven by the module's codec), power key with 1k + TVS, volume keys, DRV2605L haptic driver |
 | Motion and compass sensors | LSM6DSL and MMC5633NJL on the dedicated SENSOR_I2C bus |
 | Antenna connectors | Main, diversity, GNSS and Wi-Fi/BT: pi matching network + U.FL each |
+| Prototype display | Raspberry Pi style 22-pin 0.5 mm DSI FFC (2 lanes) for an off-the-shelf panel such as the Waveshare 4-DSI-TOUCH-A, PCA9306 to shift touch I2C from 1.8 V to 3.3 V, AP2112K 3.3 V LDO for pin 22, TPS61022 5 V boost and a 2-pin cable connector for the panel's 5 V input. Both rails switch on with GPIO_27 (DISP_PWR_EN). |
 
 The module pin list is in `tools/sc668s_pins.py`, transcribed from Table 6 of the Quectel "SC668S&SC696S Series Hardware Design" v1.0.0 (2023-06-20, marked Preliminary). Running that file checks that every pad from 1 to 323 appears exactly once.
 
 ## Not done yet
 
+- Check the 22-pin DSI pinout on real hardware. It follows the Raspberry Pi camera table (Pi 5 shares the connector between camera and display); no official Pi display table was found.
 - AMOLED display connector and its power IC, touch panel, front and rear cameras. Their module-side nets (DSI_*, FCAM_*, RCAM_*, TP_*) are already labelled.
 - Proximity and ambient light sensor (ALPS_INT is reserved)
 - Footprints: the SC668S land pattern and the connectors (USB-C, hybrid tray, jack, battery, display FPC)

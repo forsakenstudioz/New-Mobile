@@ -237,7 +237,7 @@ M = {  # pin name -> net
     "EAR_P": "EAR_P", "EAR_M": "EAR_M", "SPK_P": "SPK_P", "SPK_M": "SPK_M",
     "SENSOR_I2C_SCL": "I2C_SENS_SCL", "SENSOR_I2C_SDA": "I2C_SENS_SDA", "ACCL_INT": "IMU_INT1",
     "GYRO_INT": "IMU_INT2", "ALPS_INT": "ALPS_INT",
-    "GPIO_9": "CHG_INT", "GPIO_85": "FG_INT", "GPIO_26": "HAPTIC_EN",
+    "GPIO_9": "CHG_INT", "GPIO_85": "FG_INT", "GPIO_26": "HAPTIC_EN", "GPIO_27": "DISP_PWR_EN",
 }
 for i in range(4):  # CSI0 = front camera, CSI1 = rear camera (module defaults)
     for pre, cam in (("CSI0", "FCAM"), ("CSI1", "RCAM")):
@@ -431,6 +431,53 @@ for k, ant in enumerate(("ANT_MAIN", "ANT_DRX", "ANT_GNSS", "ANT_WIFI")):
     s.part(f"J{10 + k}", "Connector:Conn_Coaxial", f"U.FL ({ant[4:].lower()})", x + 26 * G, 44 * G,
            {"1": m, "2": "GND"}, footprint="Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical", local=(m,))
 s.text("GNSS: passive antenna only. The guide's active-antenna option (GNSS_LNA_EN) is not used.", 20, 110)
+sheets.append(s)
+
+# ------------------------------------------------------------------ prototype display
+s = Sheet("display", "Prototype display: Raspberry Pi style 22-pin DSI", "display.kicad_sch", 8)
+s.text("Prototype only: takes an off-the-shelf Raspberry Pi DSI panel (tested target: Waveshare 4-DSI-TOUCH-A, 4 in 480x800, ST7701S + GT911).", 20, 15)
+s.text("J20 pinout follows the Raspberry Pi 22-pin camera/display connector (GND 1/4/7/10/13/16/19, I2C 20/21, 3V3 22). Two DSI lanes are used.", 20, 21)
+s.text("Check before ordering: the pinout comes from Pi CSI tables (Pi 5 connectors are shared CSI/DSI); confirm on a Pi 5 or the panel's schematic.", 20, 27)
+s.text("The panel takes 5 V (180 mA min) on a separate 2-wire cable: J21, fed by U12 boost from VBAT.", 20, 33)
+J20 = {"1": "GND", "2": "DSI_D0_N", "3": "DSI_D0_P", "4": "GND", "5": "DSI_D1_N", "6": "DSI_D1_P", "7": "GND",
+       "8": "DSI_CLK_N", "9": "DSI_CLK_P", "10": "GND", "11": "NC", "12": "NC", "13": "GND", "14": "NC", "15": "NC",
+       "16": "GND", "17": "NC", "18": "NC", "19": "GND", "20": "DISP_SCL_3V3", "21": "DISP_SDA_3V3", "22": "DISP_3V3"}
+s.part("J20", "Connector_Generic:Conn_01x22", "22-pin 0.5 mm FFC (RPi DSI)", 40 * G, 60 * G, J20,
+       footprint="Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal",
+       local=("DISP_SCL_3V3", "DISP_SDA_3V3", "DISP_3V3"),
+       note="Lanes 2-3 and pins 17/18 (camera/display GPIOs on a Pi) unused; DSI_D2/D3 stay free for the final AMOLED")
+# I2C level shift: module TP_I2C is 1.8 V, the Pi panel expects 3.3 V
+s.part("U11", "Interface:PCA9306", "PCA9306 I2C level shifter", 80 * G, 50 * G,
+       {"1": "GND", "2": "VDD_PU_1V8", "3": "TP_SCL", "4": "TP_SDA", "5": "DISP_SDA_3V3", "6": "DISP_SCL_3V3",
+        "7": "DISP_I2C_EN", "8": "DISP_I2C_EN"},
+       footprint="Package_SO:VSSOP-8_2.3x2mm_P0.5mm", local=("DISP_SCL_3V3", "DISP_SDA_3V3", "DISP_I2C_EN"),
+       note="EN tied to VREF2, 200k to 3.3 V (PCA9306 datasheet typical circuit); 1.8 V side uses the module sheet pull-ups R3/R4")
+rc(s, "R90", R, "200k", 92 * G, 40 * G, "DISP_3V3", "DISP_I2C_EN", R0402, local=("DISP_3V3", "DISP_I2C_EN"))
+rc(s, "C90", C, "100nF", 98 * G, 40 * G, "DISP_I2C_EN", "GND", C0402, local=("DISP_I2C_EN",))
+rc(s, "R91", R, "2.2k", 104 * G, 40 * G, "DISP_3V3", "DISP_SCL_3V3", R0402, local=("DISP_3V3", "DISP_SCL_3V3"))
+rc(s, "R92", R, "2.2k", 110 * G, 40 * G, "DISP_3V3", "DISP_SDA_3V3", R0402, local=("DISP_3V3", "DISP_SDA_3V3"))
+# 3.3 V for the connector's pin 22
+s.part("U13", "Regulator_Linear:AP2112K-3.3", "AP2112K-3.3", 80 * G, 80 * G,
+       {"1": "VBAT", "2": "GND", "3": "DISP_PWR_EN", "4": "NC", "5": "DISP_3V3"},
+       footprint="Package_TO_SOT_SMD:SOT-23-5", local=("DISP_3V3",))
+rc(s, "C91", C, "1uF", 70 * G, 90 * G, "VBAT", "GND", C0402)
+rc(s, "C92", C, "1uF", 90 * G, 90 * G, "DISP_3V3", "GND", C0402, local=("DISP_3V3",))
+# 5 V boost for the panel's power cable
+s.part("U12", "Converter_DCDC:TPS61022", "TPS61022 5 V boost", 130 * G, 80 * G,
+       {"1": "GND", "2": "BST_SW", "3": "DISP_5V", "4": "BST_FB", "5": "DISP_PWR_EN", "6": "GND", "7": "VBAT"},
+       footprint="Package_DFN_QFN:Texas_RWU0007A_VQFN-7_2x2mm_P0.5mm", local=("BST_SW", "DISP_5V", "BST_FB"),
+       note="MODE low = auto PFM for light-load efficiency")
+s.part("L2", "Device:L_Small", "1uH 3A", 120 * G, 70 * G, {"1": "VBAT", "2": "BST_SW"},
+       footprint="Inductor_SMD:L_Coilcraft_XAL4020-XXX", local=("BST_SW",))
+rc(s, "C93", C, "10uF", 116 * G, 90 * G, "VBAT", "GND", C0603)
+rc(s, "R93", R, "732k 1%", 146 * G, 74 * G, "DISP_5V", "BST_FB", R0402, local=("DISP_5V", "BST_FB"),
+   note="VOUT = 0.6 V x (1 + R93/R94) = 5.0 V; check VREF in the TPS61022 datasheet")
+rc(s, "R94", R, "100k 1%", 146 * G, 86 * G, "BST_FB", "GND", R0402, local=("BST_FB",))
+for k in range(2):
+    rc(s, f"C{94 + k}", C, "22uF", (154 + 6 * k) * G, 86 * G, "DISP_5V", "GND", C0805, local=("DISP_5V",))
+s.part("J21", "Connector_Generic:Conn_01x02", "Panel 5 V cable", 175 * G, 80 * G, {"1": "DISP_5V", "2": "GND"},
+       footprint="Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal", local=("DISP_5V",),
+       note="Pin 1 = 5 V, pin 2 = GND; make a lead to the panel's 5 V/GND header")
 sheets.append(s)
 
 # ------------------------------------------------------------------ root sheet
