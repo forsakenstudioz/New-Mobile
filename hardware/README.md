@@ -14,16 +14,19 @@ The files are in KiCad 7 format. KiCad 8 and 9 open them and upgrade them on sav
 
 | Sheet | What's on it |
 | --- | --- |
-| USB-C, ESD and battery | USB-C 2.0 receptacle, USBLC6 ESD, VBUS TVS, 5.1k CC pull-downs, battery connector, VBAT bulk caps |
-| Hybrid SIM tray | SIM1, SIM2 and microSD with series resistors and filter caps |
-| 3.5 mm jack, buttons and vibration | CTIA jack, power and volume keys, DRV2605L haptic driver and ERM motor |
-| Motion and compass sensors | LSM6DSL accel + gyro and MMC5633NJL compass on a 1.8 V I2C bus with pull-ups |
-| SC668S module (placeholder) | PWR_FLAGs only. The module symbol is added once we have its pinout. |
+| SC668S module | The module (all 323 pads), VBAT capacitors and TVS, VRTC cap, LDO output caps, 1.8 V I2C pull-ups |
+| USB-C, charger, fuel gauge and battery | USB-C 2.0 with ESD, BQ25895 charger (SYS output feeds the module's VBAT), BQ27441 fuel gauge with 10 mΩ sense resistor, battery connector with NTC |
+| Hybrid SIM tray | SIM1 and SIM2 per the guide's reference design (22R, 22pF, 10k pull-up, TVS array), microSD with 33R series resistors and ESD |
+| Audio, keys and vibration | CTIA jack with detect, earpiece, loudspeaker, two mics (driven by the module's codec), power key with 1k + TVS, volume keys, DRV2605L haptic driver |
+| Motion and compass sensors | LSM6DSL and MMC5633NJL on the dedicated SENSOR_I2C bus |
+| Antenna connectors | Main, diversity, GNSS and Wi-Fi/BT: pi matching network + U.FL each |
+
+The module pin list is in `tools/sc668s_pins.py`, transcribed from Table 6 of the Quectel "SC668S&SC696S Series Hardware Design" v1.0.0 (2023-06-20, marked Preliminary). Running that file checks that every pad from 1 to 323 appears exactly once.
 
 ## Not done yet
 
-- The SC668S module symbol and footprint (needs the SC668S hardware design guide)
-- Display, touch, cameras, audio amplifier, antennas and the AMOLED power IC
-- Proximity and ambient light sensor (needs a part with 1.8 V I/O)
-- Footprints for connectors, which depend on the exact parts chosen
-- ERC: KiCad 7's command-line tool can't run ERC, so connectivity was checked from the exported netlist. Run ERC in KiCad 8 or 9 on your computer.
+- AMOLED display connector and its power IC, touch panel, front and rear cameras. Their module-side nets (DSI_*, FCAM_*, RCAM_*, TP_*) are already labelled.
+- Proximity and ambient light sensor (ALPS_INT is reserved)
+- Footprints: the SC668S land pattern and the connectors (USB-C, hybrid tray, jack, battery, display FPC)
+- ERC: KiCad 7's command-line tool can't run ERC, so connectivity was checked from the exported netlist. Run ERC in KiCad 8 or 9.
+- Check the newest Quectel guide before ordering boards. v1.0.0 is preliminary.
